@@ -1,6 +1,6 @@
 # Sistemas operativos
 
-![Ilustración de sistemas operativos](./sistemas-operativos.svg)
+![Ilustración de sistemas operativos](./sistemas-operativos-0.svg)
 
 ## Índice
 
