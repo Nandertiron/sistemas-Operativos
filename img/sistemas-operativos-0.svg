@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420">
+  <rect width="960" height="420" rx="24" fill="#0f172a"/>
+  <text x="480" y="76" text-anchor="middle" fill="#f8fafc"
+        font-family="Arial, sans-serif" font-size="42" font-weight="bold">
+    Sistemas operativos
+  </text>
+
+  <g transform="translate(105 145)">
+    <rect width="220" height="170" rx="18" fill="#2563eb"/>
+    <rect x="28" y="28" width="164" height="102" rx="10" fill="#dbeafe"/>
+    <rect x="84" y="130" width="52" height="18" rx="4" fill="#93c5fd"/>
+    <text x="110" y="153" text-anchor="middle" fill="#eff6ff"
+          font-family="Arial, sans-serif" font-size="20" font-weight="bold">Windows</text>
+  </g>
+
+  <g transform="translate(370 145)">
+    <rect width="220" height="170" rx="18" fill="#16a34a"/>
+    <circle cx="110" cy="76" r="48" fill="#dcfce7"/>
+    <path d="M110 42c-18 12-28 25-30 40 10-5 20-4 30 2 10-6 20-7 30-2-2-15-12-28-30-40z"
+          fill="#16a34a"/>
+    <text x="110" y="153" text-anchor="middle" fill="#f0fdf4"
+          font-family="Arial, sans-serif" font-size="20" font-weight="bold">Linux</text>
+  </g>
+
+  <g transform="translate(635 145)">
+    <rect width="220" height="170" rx="18" fill="#7c3aed"/>
+    <rect x="28" y="28" width="164" height="102" rx="10" fill="#ede9fe"/>
+    <path d="M110 45c-28 20-29 49-10 62 15 10 33-1 33-18 0-15-10-33-23-44z"
+          fill="#7c3aed"/>
+    <text x="110" y="153" text-anchor="middle" fill="#faf5ff"
+          font-family="Arial, sans-serif" font-size="20" font-weight="bold">Otros sistemas</text>
+  </g>
+</svg>
